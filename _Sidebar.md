@@ -1,7 +1,9 @@
 - Prerequisites
+  - Docker
+  - Nvidia Drivers
 - Usage
-   - Basic Usage
-   - Advanced Usage
-   - Using a GPU
+  - Basic Usage
+  - Advanced Usage
+  - Using a GPU
 - Building
 - Contributing
