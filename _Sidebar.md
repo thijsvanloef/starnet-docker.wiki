@@ -1,5 +1,6 @@
-- Prerequisites
-  - Docker
+- [Quickstart](https://github.com/thijsvanloef/starnet-docker/wiki/Quickstart)
+- [Prerequisites](https://github.com/thijsvanloef/starnet-docker/wiki/Prerequisites)
+  - [Docker](https://github.com/thijsvanloef/starnet-docker/wiki/Docker)
   - Nvidia Drivers
 - Usage
   - Basic Usage
