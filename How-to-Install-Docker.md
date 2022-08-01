@@ -1,4 +1,5 @@
 ## Installing Docker Desktop on Windows
+
 The following steps will guide to through the Docker Desktop installation:
 
 - Go to the [Docker Desktop download page.](https://www.docker.com/products/docker-desktop)
