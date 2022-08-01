@@ -2,9 +2,9 @@
 - [Prerequisites](https://github.com/thijsvanloef/starnet-docker/wiki/Prerequisites)
   - [Docker](https://github.com/thijsvanloef/starnet-docker/wiki/Docker)
   - [Nvidia Drivers](https://github.com/thijsvanloef/starnet-docker/wiki/Nvidia-drivers)
-- Usage
-  - Basic Usage
-  - Advanced Usage
-  - Using a GPU
+- [Usage](https://github.com/thijsvanloef/starnet-docker/wiki/Usage)
+  - [Basic Usage](https://github.com/thijsvanloef/starnet-docker/wiki/Basic-Usage)
+  - [Advanced Usage](https://github.com/thijsvanloef/starnet-docker/wiki/Advanced-Usage)
+  - [Using a GPU](https://github.com/thijsvanloef/starnet-docker/wiki/Using-GPU)
 - Building
 - Contributing
